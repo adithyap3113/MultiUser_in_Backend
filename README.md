@@ -1,0 +1,1 @@
+A production-style backend system built using Node.js, Express, PostgreSQL, and Socket.IO, designed to support secure multi-user collaboration with real-time updates and scalable architecture.
